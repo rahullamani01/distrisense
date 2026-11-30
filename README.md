@@ -1,5 +1,12 @@
 # DistriSense — Adaptive Distribution Intelligence
 
+**Experimental Tree Observatory:** Run `python -m streamlit run
+observatory_app.py` from [`backend/`](backend/) to inspect a separately fitted
+synthetic gradient-boosted tree experiment. See
+[`docs/TREE_OBSERVATORY.md`](docs/TREE_OBSERVATORY.md) for setup, interactive
+traversal, 200-stage playback and limitations. This does not change the
+accepted app or add a neural network.
+
 **Team Byte Works** · Triwizathon 2026 · Problem Statement 2
 
 Weekly FMCG replenishment planner. For each store × SKU it recommends which
